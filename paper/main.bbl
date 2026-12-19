@@ -45,6 +45,15 @@ Lisa Cenek, Lizzie Ferguson, Eyobel Gebre, Cassandra Marcussen, Jason Meintjes,
 \newblock arXiv:2108.09821v2, \url{https://arxiv.org/abs/2108.09821}, August
   2021.
 
+\bibitem{Cenek2026screewidth}
+Lisa Cenek, Lizzie Ferguson, Eyobel Gebre, Cassandra Marcussen, Jason Meintjes,
+  Ralph Morrison, Liz Ostermeyer, Shefali Ramakrishna, and Ben Weber.
+\newblock Scramble number and tree-cut decompositions.
+\newblock {\em The Art of Discrete and Applied Mathematics}, 9(2):\#P2.05,
+  2026.
+\newblock arXiv:2209.01459v1,
+  \url{https://doi.org/10.26493/2590-9770.1792.fb4}.
+
 \bibitem{Chau2025}
 Hou~Tin Chau, David Ellis, Ehud Friedgut, and Noam Lifshitz.
 \newblock On the maximum degree of induced subgraphs of the {Kneser} graph.

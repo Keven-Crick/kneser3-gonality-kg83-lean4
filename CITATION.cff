@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this Lean 4 formalization or paper, please cite it as below."
 type: software
 title: "Exact Scramble Number, Divisorial Gonality, and Strict Separation on KG(8, 3) with Pure Lean 4 Formalization for Three-Subset Kneser Graphs"
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-19
 doi: "10.5281/zenodo.25428335"
 license: Apache-2.0
