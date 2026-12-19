@@ -1,11 +1,11 @@
 # Exact Scramble Number, Divisorial Gonality, and Strict Separation on `KG(8, 3)` in Pure Lean 4
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25428335.svg)](https://doi.org/10.5281/zenodo.25428335)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25431797.svg)](https://doi.org/10.5281/zenodo.25431797)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
 [![Lean 4.37.0](https://img.shields.io/badge/Lean-4.37.0%20(Init%20only)-1B3B6F.svg)](lean-toolchain)
 
 **Author:** Keven Crick (`kevencrick@icloud.com`, ORCID: [0009-0005-1705-5205](https://orcid.org/0009-0005-1705-5205))  
-**Version:** `1.0.1` (December 19, 2026) · **Zenodo DOI:** [`10.5281/zenodo.25428335`](https://doi.org/10.5281/zenodo.25428335) (Concept DOI: [`10.5281/zenodo.25428334`](https://doi.org/10.5281/zenodo.25428334))  
+**Version:** `1.0.1` (December 19, 2026) · **Zenodo DOI:** [`10.5281/zenodo.25431797`](https://doi.org/10.5281/zenodo.25431797) (Concept DOI: [`10.5281/zenodo.25428334`](https://doi.org/10.5281/zenodo.25428334))  
 **Paper:** [`paper/main.pdf`](paper/main.pdf)  
 **Scope & Priority:** Strictly pure-core `Lean 4.37.0` (`Init` only, zero `Mathlib`, zero `sorry`, zero `native_decide`, zero external solver premises). Every theorem is for $k = 3$ ($\mathrm{KG}(n, 3)$) only; $n = 7$ is out of scope. **Priority is unassessed** (dated December 19, 2026 comparison against open-access literature).
 
