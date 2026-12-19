@@ -1,0 +1,104 @@
+\begin{thebibliography}{10}
+
+\bibitem{Badalov2026kg93}
+Elias Badalov.
+\newblock The scramble number and gonality of the {Kneser} graph on triples of
+  nine points.
+\newblock Figshare preprint (3 Dec 2026),
+  \url{https://doi.org/10.6084/m9.figshare.35204230.v1}, December 2026.
+
+\bibitem{BakerNorine2007}
+Matthew Baker and Serguei Norine.
+\newblock Riemann--{Roch} and {Abel}--{Jacobi} theory on a finite graph.
+\newblock {\em Advances in Mathematics}, 215(2):766--788, 2007.
+\newblock \url{https://doi.org/10.1016/j.aim.2007.04.012}.
+
+\bibitem{BakerShokrieh2013}
+Matthew Baker and Farbod Shokrieh.
+\newblock Chip-firing games, potential theory on graphs, and spanning trees.
+\newblock {\em Journal of Combinatorial Theory, Series A}, 120(1):164--182,
+  2013.
+\newblock arXiv:1107.1313v2, \url{https://arxiv.org/abs/1107.1313}.
+
+\bibitem{BalbuenaMarcote2019}
+Camino Balbuena and Xavier Marcote.
+\newblock The $p$-restricted edge-connectivity of {Kneser} graphs.
+\newblock {\em Applied Mathematics and Computation}, 343:258--267, 2019.
+\newblock \url{https://doi.org/10.1016/j.amc.2018.09.072}.
+
+\bibitem{Ballinas2026kneser}
+Luis~A. Ballinas, Willoughby Caine, D.~Blake Hopkins, and Doel Rivera~Laboy.
+\newblock On the gonality of {Kneser} graphs.
+\newblock arXiv:2609.00258v3, \url{https://arxiv.org/abs/2609.00258}, November
+  2026.
+
+\bibitem{BresarDravec2021}
+Bo{\v{s}}tjan Bre{\v{s}}ar and Tanja Dravec.
+\newblock On the dissociation number of {Kneser} graphs.
+\newblock arXiv:2108.10801v1, \url{https://arxiv.org/abs/2108.10801}, August
+  2021.
+
+\bibitem{Cenek2021}
+Lisa Cenek, Lizzie Ferguson, Eyobel Gebre, Cassandra Marcussen, Jason Meintjes,
+  Ralph Morrison, Liz Ostermeyer, and Shefali Ramakrishna.
+\newblock Uniform scrambles on graphs.
+\newblock arXiv:2108.09821v2, \url{https://arxiv.org/abs/2108.09821}, August
+  2021.
+
+\bibitem{Chau2025}
+Hou~Tin Chau, David Ellis, Ehud Friedgut, and Noam Lifshitz.
+\newblock On the maximum degree of induced subgraphs of the {Kneser} graph.
+\newblock Combinatorial Theory 5(1), arXiv:2312.06370v4,
+  \url{https://arxiv.org/abs/2312.06370}, 2025.
+
+\bibitem{Crick2026kneser2}
+Keven Crick.
+\newblock Divisorial gonality and scramble number of two-subset {Kneser} graphs
+  in pure {Lean 4}.
+\newblock Zenodo v1.0.0, \url{https://doi.org/10.5281/zenodo.25393322},
+  December 2026.
+
+\bibitem{MouraUllrich2021}
+Leonardo de~Moura and Sebastian Ullrich.
+\newblock The {Lean 4} theorem prover and programming language.
+\newblock In {\em Automated Deduction -- CADE 28}, volume 12699 of {\em Lecture
+  Notes in Computer Science}, pages 625--635. Springer, 2021.
+\newblock \url{https://doi.org/10.1007/978-3-030-79876-5_37}.
+
+\bibitem{Echavarria2022}
+Marchelle Echavarria, Max Everett, Robin Huang, Liza Jacoby, Ralph Morrison,
+  and Ben Schreiner.
+\newblock On the scramble number of graphs.
+\newblock {\em Discrete Applied Mathematics}, 310:43--59, 2022.
+\newblock \url{https://doi.org/10.1016/j.dam.2021.12.009}.
+
+\bibitem{FranklKupavskii2025}
+Peter Frankl and Andrey Kupavskii.
+\newblock Maximal degrees in subgraphs of {Kneser} graphs.
+\newblock arXiv:2004.08718v1, \url{https://arxiv.org/abs/2004.08718}, 2025.
+
+\bibitem{GLPPS2012}
+D{\'a}niel Gerbner, Nathan Lemons, Cory Palmer, Bal{\'a}zs Patk{\'o}s, and Vajk
+  Sz{\'e}csi.
+\newblock Almost intersecting families of sets.
+\newblock {\em SIAM Journal on Discrete Mathematics}, 26(4):1657--1669, 2012.
+\newblock \url{https://doi.org/10.1137/120878744}.
+
+\bibitem{Harp2022}
+Michael Harp, Elijah Jackson, David Jensen, and Noah Speeter.
+\newblock A new lower bound on graph gonality.
+\newblock {\em Discrete Applied Mathematics}, 309:172--179, 2022.
+\newblock \url{https://doi.org/10.1016/j.dam.2021.11.003}.
+
+\bibitem{HarveyWood2014}
+Daniel~J. Harvey and David~R. Wood.
+\newblock Treewidth of the {Kneser} graph and the {Erd\H{o}s}--{Ko}--{Rado}
+  theorem.
+\newblock arXiv:1310.5400v1, \url{https://arxiv.org/abs/1310.5400}, 2014.
+
+\bibitem{LiuCaoLu2021}
+Ke~Liu, Mengyu Cao, and Mei Lu.
+\newblock Treewidth of the generalized {Kneser} graphs.
+\newblock arXiv:2011.12725v2, \url{https://arxiv.org/abs/2011.12725}, 2021.
+
+\end{thebibliography}

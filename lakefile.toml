@@ -1,0 +1,134 @@
+name = "kneser3"
+defaultTargets = ["KG83GonalityExact", "Audit"]
+
+[[lean_lib]]
+name = "Kneser3"
+
+[[lean_lib]]
+name = "Audit"
+
+[[lean_lib]]
+name = "KG83"
+
+[[lean_lib]]
+name = "KG83Katona"
+
+[[lean_lib]]
+name = "KG83Average"
+
+[[lean_lib]]
+name = "KG83Orbit"
+
+[[lean_lib]]
+name = "KG83Counts"
+
+[[lean_lib]]
+name = "KG83Cancel"
+
+[[lean_lib]]
+name = "KG83Decompose"
+
+[[lean_lib]]
+name = "KG83Select"
+
+[[lean_lib]]
+name = "KG83Action"
+
+[[lean_lib]]
+name = "KG83PairAction"
+
+[[lean_lib]]
+name = "KG83Transitive"
+
+[[lean_lib]]
+name = "KG83OrderAction"
+
+[[lean_lib]]
+name = "KG83Dissociation"
+
+[[lean_lib]]
+name = "KG83SnUpper"
+
+[[lean_lib]]
+name = "KG83Trees"
+
+[[lean_lib]]
+name = "KG83Mantel"
+
+[[lean_lib]]
+name = "KG83Family"
+
+[[lean_lib]]
+name = "KG83Cut"
+
+[[lean_lib]]
+name = "KG83Structure"
+
+[[lean_lib]]
+name = "KG83Roots"
+
+[[lean_lib]]
+name = "KG83RootAction"
+
+[[lean_lib]]
+name = "KG83Forcing"
+
+[[lean_lib]]
+name = "KG83CanonicalPath"
+
+[[lean_lib]]
+name = "KG83CanonicalCycle"
+
+[[lean_lib]]
+name = "KG83Prune"
+
+[[lean_lib]]
+name = "KG83CycleBound"
+
+[[lean_lib]]
+name = "KG83OneOverlap"
+
+[[lean_lib]]
+name = "KG83TwoOverlap"
+
+[[lean_lib]]
+name = "KG83ScrambleExact"
+
+[[lean_lib]]
+name = "KG83DeleteBound"
+
+[[lean_lib]]
+name = "KG83Energy"
+
+[[lean_lib]]
+name = "KG83Gap"
+
+[[lean_lib]]
+name = "KG83Minimum"
+
+[[lean_lib]]
+name = "KG83Descent"
+
+[[lean_lib]]
+name = "KG83Zero"
+
+[[lean_lib]]
+name = "KG83ZeroCut"
+
+[[lean_lib]]
+name = "KG83Excess"
+
+[[lean_lib]]
+name = "KG83ClawGeometry"
+
+[[lean_lib]]
+name = "KG83ZeroDegree"
+
+[[lean_lib]]
+name = "KG83PairCharge"
+
+[[lean_lib]]
+name = "KG83PathExcess"
+
+[[lean_lib]]
+name = "KG83GonalityExact"
